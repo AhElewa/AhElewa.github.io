@@ -19,3 +19,11 @@ Update these placeholders in `index.html`:
 - Netlify: https://www.netlify.com/
 
 This is a static site; no paid hosting or database is required. A custom domain is optional.
+
+
+Updated contact and profile links (December 2026):
+Email: ahmed.elewa@eaea.sci.eg
+Google Scholar: https://scholar.google.com/citations?user=vMPBBAYAAAAJ&hl=en
+ORCID: https://orcid.org/0000-0001-8943-5710
+Scopus: https://www.scopus.com/authid/detail.uri?authorId=57190819174
+LinkedIn: https://www.linkedin.com/in/ahmed-elewa-97480b123/
