@@ -17,3 +17,5 @@ Publish:
 4. Website URL: https://ahelewa.github.io/
 
 The complete publication list and portrait photo are not included in this update.
+
+Publication list: 47 records from Ahmed_Elewa_Publication_List_Extracted.docx have been added to index.html, grouped by year with DOI links.
